@@ -1,0 +1,16 @@
+# Vim swap files
+*.swp
+*.swo
+*~
+
+# VS Code settings
+.vscode/
+
+# Generated reports
+*.txt
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
