@@ -95,6 +95,6 @@ chmod +x network_information.sh
 
 ## 👩‍💻 Author
 
-**Shavi**
+**ZeroTrace-Labs**
 
 Learning Linux, Networking and Cybersecurity.
